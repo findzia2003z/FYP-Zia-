@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+w2v/*.npy
+w2v/.ipynb_checkpoints/
+data/plain_sql
